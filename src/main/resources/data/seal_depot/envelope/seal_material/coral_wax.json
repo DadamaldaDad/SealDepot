@@ -1,0 +1,10 @@
+{
+    "impression_palette": {
+        "base": "#FFBA614E",
+        "highlight": "#FFD9947E",
+        "shadow": "#FF852F29",
+        "side": "#FFA04037"
+    },
+    "model_tint_color": "#FFDB967B",
+    "sprite": "seal_depot:seal/material/coral_wax"
+}

@@ -1,0 +1,10 @@
+{
+    "impression_palette": {
+        "base": "#FF33AE73",
+        "highlight": "#FF5AD09D",
+        "shadow": "#FF0F7639",
+        "side": "#FF1D924C"
+    },
+    "model_tint_color": "#FF5CD19B",
+    "sprite": "seal_depot:seal/material/mint_wax"
+}

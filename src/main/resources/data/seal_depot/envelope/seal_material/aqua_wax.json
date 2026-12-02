@@ -1,0 +1,10 @@
+{
+    "impression_palette": {
+        "base": "#FF4AC6B5",
+        "highlight": "#FF7FE4D1",
+        "shadow": "#FF249383",
+        "side": "#FF35AD99"
+    },
+    "model_tint_color": "#FF81E5D0",
+    "sprite": "seal_depot:seal/material/aqua_wax"
+}

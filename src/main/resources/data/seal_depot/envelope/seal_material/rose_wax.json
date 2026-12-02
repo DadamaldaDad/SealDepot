@@ -1,0 +1,10 @@
+{
+    "impression_palette": {
+        "base": "#FFD04A58",
+        "highlight": "#FFEC7F89",
+        "shadow": "#FF9F242F",
+        "side": "#FFB8353D"
+    },
+    "model_tint_color": "#FFED8187",
+    "sprite": "seal_depot:seal/material/rose_wax"
+}

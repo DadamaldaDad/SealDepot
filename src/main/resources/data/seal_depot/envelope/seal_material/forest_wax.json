@@ -1,0 +1,10 @@
+{
+    "impression_palette": {
+        "base": "#FF2D8B29",
+        "highlight": "#FF56B450",
+        "shadow": "#FF0C4C09",
+        "side": "#FF186B13"
+    },
+    "model_tint_color": "#FF58B54E",
+    "sprite": "seal_depot:seal/material/forest_wax"
+}

@@ -1,0 +1,10 @@
+{
+    "impression_palette": {
+        "base": "#FFC98650",
+        "highlight": "#FFE6B082",
+        "shadow": "#FF97452C",
+        "side": "#FFB0653A"
+    },
+    "model_tint_color": "#FFE7B180",
+    "sprite": "seal_depot:seal/material/tan_wax"
+}

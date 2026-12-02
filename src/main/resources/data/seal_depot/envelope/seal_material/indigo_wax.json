@@ -1,0 +1,10 @@
+{
+    "impression_palette": {
+        "base": "#FF2E174E",
+        "highlight": "#FF57427C",
+        "shadow": "#FF0C0328",
+        "side": "#FF190837"
+    },
+    "model_tint_color": "#FF59457A",
+    "sprite": "seal_depot:seal/material/indigo_wax"
+}

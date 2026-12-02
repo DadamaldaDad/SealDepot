@@ -1,0 +1,10 @@
+{
+    "impression_palette": {
+        "base": "#FF77792D",
+        "highlight": "#FFA4A654",
+        "shadow": "#FF36370C",
+        "side": "#FF545716"
+    },
+    "model_tint_color": "#FFA6A852",
+    "sprite": "seal_depot:seal/material/olive_wax"
+}

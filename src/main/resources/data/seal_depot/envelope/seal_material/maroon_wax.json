@@ -1,0 +1,10 @@
+{
+    "impression_palette": {
+        "base": "#FF65220D",
+        "highlight": "#FF974D33",
+        "shadow": "#FF300601",
+        "side": "#FF410F03"
+    },
+    "model_tint_color": "#FF994F30",
+    "sprite": "seal_depot:seal/material/maroon_wax"
+}

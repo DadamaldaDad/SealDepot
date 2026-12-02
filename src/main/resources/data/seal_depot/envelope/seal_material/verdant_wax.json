@@ -1,0 +1,10 @@
+{
+    "impression_palette": {
+        "base": "#FF20460F",
+        "highlight": "#FF4B7735",
+        "shadow": "#FF052001",
+        "side": "#FF0E3103"
+    },
+    "model_tint_color": "#FF4D7A32",
+    "sprite": "seal_depot:seal/material/verdant_wax"
+}

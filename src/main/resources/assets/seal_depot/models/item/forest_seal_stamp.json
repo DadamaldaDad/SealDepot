@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "seal_depot:item/forest_seal_stamp"
+    }
+}

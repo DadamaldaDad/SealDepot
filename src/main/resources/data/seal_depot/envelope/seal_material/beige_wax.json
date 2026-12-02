@@ -1,0 +1,10 @@
+{
+    "impression_palette": {
+        "base": "#FFBBB395",
+        "highlight": "#FFDBD3B7",
+        "shadow": "#FF867C5C",
+        "side": "#FFA19874"
+    },
+    "model_tint_color": "#FFDCD5B5",
+    "sprite": "seal_depot:seal/material/beige_wax"
+}

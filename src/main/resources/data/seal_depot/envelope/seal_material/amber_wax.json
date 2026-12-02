@@ -1,0 +1,10 @@
+{
+    "impression_palette": {
+        "base": "#FFB49600",
+        "highlight": "#FFD5BC00",
+        "shadow": "#FF7E5800",
+        "side": "#FF997700"
+    },
+    "model_tint_color": "#FFD6BD00",
+    "sprite": "seal_depot:seal/material/amber_wax"
+}
